@@ -64,8 +64,9 @@ test('registers all packaged upstream skills with working resource paths', async
     assert.ok(!skill.content.startsWith('---'))
     assert.ok(existsSync(join(dirname(skill.path), 'SKILL.md')))
 
-    for (const match of skill.content.matchAll(/\]\(([^)]+)\)/g)) {
-      const target = match[1].split('#')[0]
+    const prose = skill.content.replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '')
+    for (const match of prose.matchAll(/\]\(([^)]+)\)/g)) {
+      const target = decodeURIComponent(match[1].split('#')[0])
       if (target === '' || /^(?:https?:|mailto:)/.test(target)) continue
       if (!target.includes('/') && !target.includes('.')) continue
       assert.ok(existsSync(resolve(dirname(skill.path), target)), `${skill.name}: missing ${target}`)

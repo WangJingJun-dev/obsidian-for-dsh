@@ -10,7 +10,7 @@ Obsidian은 아직 DeepSeek Harness 플러그인을 제공하지 않습니다. �
 
 ## 업스트림과 정렬
 
-업스트림 `1.2.3` 기준 공식 README의 플러그인 항목에는 Claude, ChatGPT/Codex, Cursor, Grok Bot, Hermes Agent가 있습니다. 설치 안내에는 Claude Code, Codex, npx skills, Gemini CLI, OpenCode도 포함됩니다. 지원 범위는 업스트림 릴리스에 따라 바뀌므로 [업스트림 설치 안내](https://github.com/obsidianmd/obsidian-skills#installation)를 기준으로 확인하세요. 이 저장소는 해당 클라이언트 설정을 복제하지 않고 DeepSeek Harness 항목만 보완합니다.
+업스트림 `1.2.4` 기준 공식 README의 공식 플러그인 항목에는 Claude, ChatGPT, Dots, Antigravity, Cursor, Grok Bot, Hermes, Kiro, OpenClaw가 있습니다. 설치 안내에는 Claude Code, Codex, Muse, npx skills, Gemini CLI, OpenCode도 포함됩니다. 지원 범위는 업스트림 릴리스에 따라 바뀌므로 [업스트림 설치 안내](https://github.com/obsidianmd/obsidian-skills#installation)를 기준으로 확인하세요. 이 저장소는 해당 클라이언트 설정을 복제하지 않고 DeepSeek Harness 항목만 보완합니다.
 
 ## 특징
 

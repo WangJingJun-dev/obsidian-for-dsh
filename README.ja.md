@@ -10,7 +10,7 @@ Obsidian はまだ DeepSeek Harness プラグインを提供していません�
 
 ## 上流との整合
 
-上流 `1.2.3` 時点の公式 README では、Claude、ChatGPT/Codex、Cursor、Grok Bot、Hermes Agent がプラグイン入口として案内されています。インストール手順には Claude Code、Codex、npx skills、Gemini CLI、OpenCode も含まれます。対応範囲は上流リリースごとに変わるため、[上流のインストール手順](https://github.com/obsidianmd/obsidian-skills#installation)を正としてください。このリポジトリは各クライアント設定を複製せず、DeepSeek Harness の入口だけを補完します。
+上流 `1.2.4` 時点の公式 README では、Claude、ChatGPT、Dots、Antigravity、Cursor、Grok Bot、Hermes、Kiro、OpenClaw が公式プラグイン入口として案内されています。インストール手順には Claude Code、Codex、Muse、npx skills、Gemini CLI、OpenCode も含まれます。対応範囲は上流リリースごとに変わるため、[上流のインストール手順](https://github.com/obsidianmd/obsidian-skills#installation)を正としてください。このリポジトリは各クライアント設定を複製せず、DeepSeek Harness の入口だけを補完します。
 
 ## 特長
 

@@ -10,7 +10,7 @@ Obsidian пока не предоставляет плагин для DeepSeek H
 
 ## Соответствие upstream
 
-По состоянию на upstream `1.2.3` официальный README перечисляет плагины для Claude, ChatGPT/Codex, Cursor, Grok Bot и Hermes Agent. Инструкция по установке также охватывает Claude Code, Codex, npx skills, Gemini CLI и OpenCode. Набор поддерживаемых клиентов меняется с релизами upstream; ориентируйтесь на [инструкцию upstream](https://github.com/obsidianmd/obsidian-skills#installation). Этот репозиторий не копирует конфигурации этих клиентов, а только добавляет вход для DeepSeek Harness.
+По состоянию на upstream `1.2.4` официальный README перечисляет официальные плагины для Claude, ChatGPT, Dots, Antigravity, Cursor, Grok Bot, Hermes, Kiro и OpenClaw. Инструкция по установке также охватывает Claude Code, Codex, Muse, npx skills, Gemini CLI и OpenCode. Набор поддерживаемых клиентов меняется с релизами upstream; ориентируйтесь на [инструкцию upstream](https://github.com/obsidianmd/obsidian-skills#installation). Этот репозиторий не копирует конфигурации этих клиентов, а только добавляет вход для DeepSeek Harness.
 
 ## Особенности
 

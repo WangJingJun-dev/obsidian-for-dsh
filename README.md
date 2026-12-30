@@ -10,7 +10,7 @@ Obsidian 尚未提供 DeepSeek Harness 插件版。本仓库补齐这一端：�
 
 ## 与上游对齐
 
-截至上游 `1.2.3`，官方 README 列出的插件入口包括 Claude、ChatGPT/Codex、Cursor、Grok Bot 和 Hermes Agent；安装说明还覆盖 Claude Code、Codex、npx skills、Gemini CLI 与 OpenCode。客户端支持范围会随上游变化，请以[上游安装说明](https://github.com/obsidianmd/obsidian-skills#installation)为准。本仓库不复制这些客户端配置，只补齐 DeepSeek Harness。
+截至上游 `1.2.4`，官方 README 列出的官方插件入口包括 Claude、ChatGPT、Dots、Antigravity、Cursor、Grok Bot、Hermes、Kiro 和 OpenClaw；安装说明还覆盖 Claude Code、Codex、Muse、npx skills、Gemini CLI 与 OpenCode。客户端支持范围会随上游变化，请以[上游安装说明](https://github.com/obsidianmd/obsidian-skills#installation)为准。本仓库不复制这些客户端配置，只补齐 DeepSeek Harness。
 
 ## 特点
 

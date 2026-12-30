@@ -1,6 +1,6 @@
 {
   "name": "obsidian-for-dsh",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Obsidian CLI as native DSH tools, plus the official Obsidian agent skills.",
   "type": "module",
   "main": "index.js",

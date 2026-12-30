@@ -10,7 +10,7 @@ Obsidian does not currently provide a DeepSeek Harness plugin. This repository a
 
 ## Alignment with upstream
 
-As of upstream `1.2.3`, the official README lists plugin entries for Claude, ChatGPT/Codex, Cursor, Grok Bot, and Hermes Agent. Its installation guide also covers Claude Code, Codex, npx skills, Gemini CLI, and OpenCode. The supported client set changes with upstream releases; use the [upstream installation guide](https://github.com/obsidianmd/obsidian-skills#installation) as the source of truth. This repository does not copy those client configurations; it only adds the DeepSeek Harness entry.
+As of upstream `1.2.4`, the official README lists official plugin entries for Claude, ChatGPT, Dots, Antigravity, Cursor, Grok Bot, Hermes, Kiro, and OpenClaw; its installation guide also covers Claude Code, Codex, Muse, npx skills, Gemini CLI, and OpenCode. The supported client set changes with upstream releases; use the [upstream installation guide](https://github.com/obsidianmd/obsidian-skills#installation) as the source of truth. This repository does not copy those client configurations; it only adds the DeepSeek Harness entry.
 
 ## Highlights
 

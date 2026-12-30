@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/obsidianmd/obsidian-skills",
-  "version": "1.2.3",
-  "commit": "a53f5910cd68e7bad88ea52f2f4eb95b9aa40800",
+  "version": "1.2.4",
+  "commit": "bd08ace5b4261e2c8ae5f606e9cfb1ae3be26bab",
   "sourcePath": "plugins/obsidian",
-  "syncedAt": "2026-11-26T05:28:01.846Z"
+  "syncedAt": "2026-12-19T02:52:25.758Z"
 }
